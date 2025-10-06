@@ -1,0 +1,220 @@
+<div id="preloader"></div>
+
+<div class="overlay"></div>
+<div class="stars" aria-hidden="true"></div>
+<div class="starts2" aria-hidden="true"></div>
+<div class="stars3" aria-hidden="true"></div>
+
+<app-theme-switch></app-theme-switch>
+<section class="service-page-layout layout-container">
+    <div class="main-container service-page-container">
+        <div class="super-title">
+            <h1 class="h1 service-main-title">Services I Offer</h1>
+            <div class="switch-btn">
+                <!-- <div class="toggle toggle--daynight">
+                    <input type="checkbox" id="toggle--daynight" class="toggle--checkbox">
+                    <label class="toggle--btn" for="toggle--daynight"><span class="toggle--feature"></span></label>
+                </div> -->
+            </div>
+        </div>
+        <!--SERVICE DETAILS SECTION BEGIN-->
+        <div class="classification-service-section">
+            <div class="service-intro">
+                <h2 class="h2 service-title-text">Web Application Development</h2>
+                <div class="servive_detailes">
+                    <p class="more-infos-by-service">Design and build secure, scalable web apps tailored to your business workflows. From dashboards and portals to booking systems and custom CRMs—built for performance, accessibility, and growth.<br/><b>What you get:</b> requirements discovery, UX wireframes, modern frontend (React/Next/Remix/Angular), robust APIs, auth & roles, testing, CI/CD, and documentation.</p>
+                </div>
+            </div>
+
+            <div class="service-intro">
+                <h2 class="h2 service-title-text">Shopify Store Development & Theme Customization</h2>
+                <div class="servive_detailes">
+                    <p class="more-infos-by-service">Conversion-focused Shopify builds—from clean themes to custom sections, checkout optimizations, and speed upgrades.<br/><b>Includes:</b> product/collection setup, metafields, app configuration, payments/shipping, and training.</p>
+                </div>
+            </div>
+
+            <div class="service-intro">
+                <h2 class="h2 service-title-text">Shopify App Development</h2>
+                <div class="servive_detailes">
+                    <p class="more-infos-by-service">Custom Shopify apps (public or custom) to automate workflows and extend your store: admin dashboards, customer-facing features, app proxies, and Shopify Functions.<br/><b>Includes:</b> Polaris UI, App Bridge, Admin GraphQL/REST, billing, and review-ready submissions.</p>
+                </div>
+            </div>
+
+            <div class="service-intro">
+                <h2 class="h2 service-title-text">Hybrid Mobile Applications</h2>
+                <div class="servive_detailes">
+                    <p class="more-infos-by-service">Launch iOS & Android with a single codebase. Pixel-perfect UI, offline-first patterns, push notifications, and seamless API integration.<br/><b>Tech:</b> React Native / Ionic, secure storage, over-the-air updates, App Store/Play Store submission.</p>
+                </div>
+            </div>
+
+            <div class="service-intro">
+                <h2 class="h2 service-title-text">Backend API Integration & Development</h2>
+                <div class="servive_detailes">
+                    <p class="more-infos-by-service">Fast, well-documented REST/GraphQL APIs and rock-solid integrations (payments, shipping, CRM, ERP, analytics).<br/><b>Includes:</b> architecture, rate-limiting, caching, webhooks, OAuth, monitoring, and versioned docs.</p>
+                </div>
+            </div>
+
+            <div class="service-intro">
+                <h2 class="h2 service-title-text">SEO & Organic Growth</h2>
+                <div class="servive_detailes">
+                    <p class="more-infos-by-service">Technical and on-page SEO to lift rankings and reduce acquisition costs.<br/><b>Includes:</b> site audit, fixes (meta, schema, sitemaps, redirects), content guidelines, Core Web Vitals, and analytics setup.</p>
+                </div>
+            </div>
+
+            <div class="service-intro">
+                <h2 class="h2 service-title-text">Website Performance Optimization</h2>
+                <div class="servive_detailes">
+                    <p class="more-infos-by-service">Make your site fast and resilient: code splitting, image/CDN strategy, caching, lazy loading, and Lighthouse improvements—without breaking design or SEO.</p>
+                </div>
+            </div>
+
+            <div class="service-intro">
+                <h2 class="h2 service-title-text">Small Business Store Creation</h2>
+                <div class="servive_detailes">
+                    <p class="more-infos-by-service">Launch a professional, easy-to-manage store with best-practice structure, payments, shipping, and clear product taxonomy—ready to scale.</p>
+                </div>
+            </div>
+        </div>
+        <!--SERVICE DETAILS SECTION END-->
+
+        <!-- SERVICE PLAN GRID VIEW BEGIN -->
+        <div class="service-plan-grid-view">
+            <div class="service-plan-head">
+                <h2 class="h2 service-plan-main-title">Engagement Plans</h2>
+                <p class="service-plan-subtitle">Choose a plan that fits your needs. Custom plans available upon request.</p>
+            </div>
+
+            <div class="pricing-container">
+                <!-- Basic Plan -->
+                <div class="pricing-card">
+                <div class="inner-glow"></div>
+                <div class="card-blur"></div>
+                <div class="plan-icon">🚀</div>
+                <h2 class="plan-name">Bronze Plan</h2>
+                <div class="price">$250<!--<span></span>--></div> 
+                <ul class="features">
+                    <li class="fixed-height-li">
+                        <div class="corp-opt-title">Choose one:</div>
+                        <ul class="corp-opt-list">
+                            <li>Shopify: small-business e-commerce site Design + build. T&C*</li>
+                            <li class="center-remove-mark">OR</li>
+                            <li>Web application starter (scaffold + core pages)</li>
+                            <li class="center-remove-mark">+</li>
+                        </ul>
+                    </li>
+                    <li>UI/UX design for selected pages</li>
+                    <li>1 free service session (Bug fix or minor enhancement within 14 days)</li>
+                    <li>Deliverables: responsive build, basic SEO setup, analytics hookup, speed pass, handover.</li>
+                    <!-- <li>24/7 Discord Support</li> -->
+                </ul>
+                <button class="cta-button" (click)="bookNowBtn()">Book Now</button>
+                <!-- <p class="comparison">Perfect for side projects</p> -->
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="pricing-card popular">
+                <div class="inner-glow"></div>
+                <div class="card-blur"></div>
+                <div class="highlight">POPULAR</div>
+                <div class="plan-icon">⚡</div>
+                <h2 class="plan-name">Gold Plan</h2>
+                <div class="price">$450<!--<span>/month</span> --></div>
+                <ul class="features">
+                    <li class="fixed-height-li">
+                        <div class="corp-opt-title">Choose one:</div>
+                        <ul class="corp-opt-list">
+                            <li>Shopify e-commerce build</li>
+                            <li class="center-remove-mark">OR</li>
+                            <li>Custom E-commerce / non-commerce website (~10 pages)</li>
+                            <li class="center-remove-mark">+</li>
+                        </ul>
+                    </li>
+                    <li>Code optimization & performance tuning</li>
+                    <li>SEO-friendly customization & integrations</li>
+                    <li>UI/UX Responsive Development</li>
+                    <li>Core Web Vitals validation</li>
+                    <li>Pixel & tracking integrations: Google Pixel/Tag Manager, Microsoft Clarity, Facebook</li>
+                    <li>2 free service sessions (within 30 days)</li>
+                    <li>Deliverables: staging + production, docs/video walkthrough, launch checklist.</li>
+                </ul>
+                <button class="cta-button" (click)="bookNowBtn()">Book Now</button>
+                <!-- <p class="comparison">Ideal for growing startups</p> -->
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="pricing-card">
+                <div class="inner-glow"></div>
+                <div class="card-blur"></div>
+                <div class="plan-icon">🏢</div>
+                <h2 class="plan-name">Platinum Plan</h2>
+                <div class="price">$800<!--<span>/month</span> --></div>
+                <ul class="features">
+                    <li class="fixed-height-li">
+                        <div class="corp-opt-title">Choose one:</div>
+                        <ul class="corp-opt-list">
+                            <li>Advanced Shopify development & theme customization</li>
+                            <li class="center-remove-mark">OR</li>
+                            <li>Custom e-commerce / non-commerce website (15+ pages)</li>
+                            <li class="center-remove-mark">+</li>
+                        </ul>
+                    </li>
+                    <li>Deep code optimization.</li>
+                    <li>SEO-friendly customization & integrations</li>
+                    <li>UI/UX responsive development</li>
+                    <li>Core Web Vitals validation</li>
+                    <li>Pixel & tracking integrations: Google, Microsoft Clarity, Facebook</li>
+                    <li>Deliverables: component library, performance budget, automation scripts, extended testing, launch & post-launch support.</li>
+                </ul>
+                <button class="cta-button" (click)="bookNowBtn()">Book Now</button>
+                <p class="comparison">For enterprise solutions</p>
+                </div>
+            </div>
+
+        </div>
+        <!-- SERVICE PLAN GRID VIEW BEGIN -->
+
+        <!-- MORE INFO SECTION BEGIN -->
+        <div class="more-info-section">
+            <div class="laxyter">
+                <h2 class="h2 more-info-title">How We’ll Work (Process)</h2>
+                <ul class="info-listing-viewer">
+                    <li class="max-ss">Discovery (Free) – goals, scope, success metrics.</li>
+                    <li class="max-ss">Proposal & Milestones – clear timeline, deliverables, price.</li>
+                    <li class="max-ss">Design & Architecture – UX flows, tech choices.</li>
+                    <li class="max-ss">Build – iterative development with weekly check-ins.</li>
+                    <li class="max-ss">QA & Performance – accessibility, SEO, Core Web Vitals.</li>
+                    <li class="max-ss">Launch – deployment + training.</li>
+                    <li class="max-ss">Post-Launch Support – your included service sessions.</li>
+                </ul>
+            </div>
+
+            <div class="laxyter">
+                <h2 class="h2 more-info-title">Tech Stack (Typical)</h2>
+                <ul class="info-listing-viewer">
+                    <li class="max-ss">Frontend: React, Next.js, Remix, Angular, Tailwind, Polaris</li>
+                    <li class="max-ss">Mobile: React Native / Ionic</li>
+                    <li class="max-ss">Backend: Node.js, Express, NestJS, GraphQL/REST, Prisma</li>
+                    <li class="max-ss">Data/Infra: PostgreSQL/MySQL, Redis, Cloudflare, Vercel/Netlify/AWS</li>
+                    <li class="max-ss">Shopify: Themes, App Bridge, Admin API, Functions, UI Extensions</li>
+                </ul>
+            </div>
+
+            <div class="laxyter">
+                <h2 class="h2 more-info-title">Add-Ons (Optional)</h2>
+                <ul class="info-listing-viewer">
+                    <li class="max-ss">Extra pages or sections</li>
+                    <li class="max-ss">Multi-language / multi-currency</li>
+                    <li class="max-ss">Advanced analytics dashboards</li>
+                    <li class="max-ss">Custom Shopify app features</li>
+                    <li class="max-ss">Content migration & data import</li>
+                    <li class="max-ss">Ongoing maintenance / SLA</li>
+                </ul>
+            </div>
+            
+        </div>
+        <!-- MORE INFO SECTION END -->
+    </div>
+</section>
+<app-floting-bar></app-floting-bar>
+<app-slim-footer></app-slim-footer>
+

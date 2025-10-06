@@ -1,0 +1,37 @@
+<!-- hamburger -->
+<div class="hamburger" id="hamburger" data-aos="fade">
+  <div class="hamburgerbase">
+    <button id="hamburger-button" (click)="hamburgerMenu()" tabindex="0" aria-label="Menu Button">
+      <span class="burger-bar" id="burger-bar1" #burgerBar1></span>
+      <span class="burger-bar" id="burger-bar2" #burgerBar2></span>
+      <span class="burger-bar" id="burger-bar3" #burgerBar3></span>
+    </button>
+  </div>
+</div>
+<!-- hamburger -->
+<div class="mobiletogglemenu" id="mobiletogglemenu" #mobiletogglemenu>
+  <ul class="mobile-navbar-tabs-ul" id="mobile-ul">
+    <li id="home-mobile-tab" class="mobile-navbar-tabs-li home activeThismobiletab" (click)="hidemenubyli()">
+      <a href="#home" tabindex="0" aria-label="Home menu button">
+        &#60;/Home&#62;
+      </a>
+    </li>
+
+    <li id="aboutme-mobile-tab" class="mobile-navbar-tabs-li about" (click)="hidemenubyli()">
+      <a href="#about" tabindex="0" aria-label="about menu button">
+        &#60;/AboutMe&#62;
+      </a>
+    </li>
+    <li id="skills-mobile-tab" class="mobile-navbar-tabs-li skills" (click)="hidemenubyli()">
+      <a href="#skills" tabindex="0" aria-label="skills menu button">
+        &#60;/Skills&#62;
+      </a>
+    </li>
+    <li id="projects-mobile-tab" class="mobile-navbar-tabs-li projects" (click)="hidemenubyli()">
+      <a href="#projects" tabindex="0" aria-label="projects menu button">
+        &#60;/Projects&#62;
+      </a>
+    </li>
+  </ul>
+</div>
+<!-- mobile toggle menu ends -->

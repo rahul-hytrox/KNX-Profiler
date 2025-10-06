@@ -1,0 +1,7 @@
+.footer-widgets__section {display: flex;flex-direction: column;justify-content: center;align-items: center;gap: 2rem;margin-bottom:2.5rem;}
+.footer_section {flex: 100%;width: 100%;}
+.section_left {display: flex;flex-direction: row;justify-content: flex-start;align-items: center;gap: 4rem;list-style: none;padding: 3rem 0 2rem 0;margin: 0;}
+.list_ts {padding: 0;margin: 0;font-size: large;color: #fff;cursor: pointer;position: relative;}
+@media screen and (max-width: 550px){
+    .section_left{flex-direction: column;gap:2.2rem;}
+}
